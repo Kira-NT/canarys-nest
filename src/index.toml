@@ -363,6 +363,10 @@ file = "resourcepacks/age_25_kelp.zip"
 hash = "48e9abd6daf06b7754541721a1434200fd393779e1c538983c4188b82677555a"
 
 [[files]]
+file = "resourcepacks/brewing_guide.zip"
+hash = "22bac5366c4d53634fca336f0e9b8d16bd6cacf0945d73f728dcd76530d717f4"
+
+[[files]]
 file = "resourcepacks/default-dark-mode.pw.toml"
 hash = "49395e3b2f04deea4b7ebd8dd4dabe24305a7653d9a283db004bd5b5dbd79b23"
 metafile = true
