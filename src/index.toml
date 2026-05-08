@@ -368,6 +368,10 @@ hash = "49395e3b2f04deea4b7ebd8dd4dabe24305a7653d9a283db004bd5b5dbd79b23"
 metafile = true
 
 [[files]]
+file = "resourcepacks/different_stems.zip"
+hash = "ad7eb9d1bf851f7bee473e28acaf9e49772eaf87e425d054404ef0c3f87eaa5d"
+
+[[files]]
 file = "resourcepacks/hoffens-minimal-armor.pw.toml"
 hash = "2fedac391c9ea08e5af55c3a58c10ee9e6b79fde9094e85a104e334a8c0913ea"
 metafile = true
