@@ -359,6 +359,11 @@ hash = "e6f6007dd38ed13a012153ae2e707f67f715e5555f4232880959eba733fda333"
 metafile = true
 
 [[files]]
+file = "resourcepacks/default-dark-mode.pw.toml"
+hash = "49395e3b2f04deea4b7ebd8dd4dabe24305a7653d9a283db004bd5b5dbd79b23"
+metafile = true
+
+[[files]]
 file = "resourcepacks/hoffens-minimal-armor.pw.toml"
 hash = "2fedac391c9ea08e5af55c3a58c10ee9e6b79fde9094e85a104e334a8c0913ea"
 metafile = true
