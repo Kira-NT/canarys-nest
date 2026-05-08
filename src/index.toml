@@ -369,6 +369,26 @@ hash = "2fedac391c9ea08e5af55c3a58c10ee9e6b79fde9094e85a104e334a8c0913ea"
 metafile = true
 
 [[files]]
+file = "resourcepacks/quieter_dispensers_and_droppers.zip"
+hash = "3de9a54052475cf5a1eff3533ec60fac6564d428d0b616f8728b8e54ac94c523"
+
+[[files]]
+file = "resourcepacks/quieter_explosions.zip"
+hash = "91b479cf932e3dd154f098643eee83a7b52f7e109badaf0e39f011fa706c7c1d"
+
+[[files]]
+file = "resourcepacks/quieter_minecarts.zip"
+hash = "a87cdc57365f10ea720f157a1ae901f6d9119bc3e737da1c5e9f6cfae9f14e45"
+
+[[files]]
+file = "resourcepacks/quieter_pistons.zip"
+hash = "2e019c632ff6c58cc49b4e8e7d2d7ae751a25b1aa76977d721acd8bfc90b7e91"
+
+[[files]]
+file = "resourcepacks/quieter_sculk_sensors.zip"
+hash = "9e6496f10ba68fcd33bee00d99649e66d95f65c04e9db46f567853358c12b7c2"
+
+[[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
 hash = "170b76f9ecf78e45a6548a16378dc03b0cbf0c3f4029abfa60be8364d23c7703"
 metafile = true
