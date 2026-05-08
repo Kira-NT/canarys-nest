@@ -188,6 +188,11 @@ hash = "dc16f0f7e19a3229f27e847064a8bff9b911c7a4f3c141920a81219265bb7630"
 metafile = true
 
 [[files]]
+file = "mods/inhabitor.pw.toml"
+hash = "19b498189bb5693fa839590b8b0b7b8ad245b31b0af436e010f9d1869537f2fd"
+metafile = true
+
+[[files]]
 file = "mods/iris.pw.toml"
 hash = "bb5dd1317e7ec98f23044b6ff4e3d04033b7fd145a9a83adcc85006976e4bf30"
 metafile = true
