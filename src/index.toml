@@ -17,6 +17,10 @@ file = "config/armorposer-common.toml"
 hash = "42e8cebb677213da0b6cc75839d0a1066771eeff8e93eb46bd99bb039e445a59"
 
 [[files]]
+file = "config/carpet/default_carpet.conf"
+hash = "4226f6ad46addd3bbf463269b9ed7881d9a0de802db2dbe1f6256494077bc49e"
+
+[[files]]
 file = "config/cwb.json"
 hash = "1c8776846c8956a6081f16699a0a3cbe1678f4ed692ecbe35fe884bbf95cbaaf"
 
@@ -107,6 +111,11 @@ metafile = true
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
 hash = "b9333d2cf8fd69760cb4263467fcb7ca60b8d7af2882573655b221b7383419ba"
+metafile = true
+
+[[files]]
+file = "mods/carpet.pw.toml"
+hash = "b140b43c302b60abcd893d3b0bf4a04796f9522af1407916b3e5bd1f10c84e97"
 metafile = true
 
 [[files]]
