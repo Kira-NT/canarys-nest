@@ -73,6 +73,10 @@ file = "config/yacl.json5"
 hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
+file = "config/zoomify.json"
+hash = "536b47361a7630806b205cf28e0370abc9707b6d1a3e14444d9326135ed759e0"
+
+[[files]]
 file = "datapacks/armor_statues.zip"
 hash = "7a080b2f89454ba12c210db2ebfb2700429b426b27c88a4af84a992b10b3ca42"
 
@@ -249,4 +253,9 @@ metafile = true
 [[files]]
 file = "mods/yacl.pw.toml"
 hash = "72bdf0c8cd10786b32b7bc8bf0e2c5dbbf9b3ee88e197bf55629612b2dacaf1c"
+metafile = true
+
+[[files]]
+file = "mods/zoomify.pw.toml"
+hash = "e6f6007dd38ed13a012153ae2e707f67f715e5555f4232880959eba733fda333"
 metafile = true

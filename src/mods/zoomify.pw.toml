@@ -1,0 +1,13 @@
+name = "Zoomify"
+filename = "zoomify-2.16.0+26.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/w7ThoJFB/versions/3zi0VJPK/zoomify-2.16.0%2B26.1.jar"
+hash-format = "sha256"
+hash = "25660b2d5a0a64688744984afa53cace840052369abcf2ccd842d8e3f7daee23"
+
+[update]
+[update.modrinth]
+mod-id = "w7ThoJFB"
+version = "3zi0VJPK"
