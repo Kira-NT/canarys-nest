@@ -117,6 +117,10 @@ file = "datapacks/double_shulker_shells.zip"
 hash = "d3d7c2ac5786eb02d00496beb3cb3fcebc300de7b15f6319ec9d114ff5c76c2a"
 
 [[files]]
+file = "datapacks/mini_blocks.zip"
+hash = "c6b5a538791f3af1c1f8a7626fc57f13b76db98f506f50b2373f8d4e8e10f026"
+
+[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "ed8c695264994447d5ef5d0c9032f9e427c2972a628cc90d5c504c1f61f4f0a0"
 metafile = true
