@@ -207,6 +207,11 @@ hash = "d6dbf42e1cf8361240ddd15dbf8c1a066401ad7a6de125568decb4f6d5edbfc8"
 metafile = true
 
 [[files]]
+file = "mods/nvidium.pw.toml"
+hash = "039f078e9970e6c68638cf2c77bb2c04e55e8217bd97ff8330ee405d751f41d0"
+metafile = true
+
+[[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "03ecfd492cdb19fb6c37dd02ffb0458b6dad1efe2907333e893190594e83e3c2"
 metafile = true

@@ -1,0 +1,8 @@
+name = "Nvidium"
+filename = "nvidium-0.4.3-beta10-26.1.jar"
+side = "client"
+
+[download]
+url = "https://github.com/drouarb/nvidium/releases/download/0.4.3-beta10/nvidium-0.4.3-beta10-26.1.jar"
+hash-format = "sha256"
+hash = "ca4643af4611310a6c3b960fe202c4c9833050b93383d104ef25afed7757ee50"
