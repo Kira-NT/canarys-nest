@@ -102,6 +102,11 @@ hash = "ed1778f8d268b2502352a149239707c3993dc5d4f10006f671d51562558ec979"
 metafile = true
 
 [[files]]
+file = "mods/krypton.pw.toml"
+hash = "8b27aafb75d29b7601cf79a4cc26d69ac88248f7455293fbc061c0681899013e"
+metafile = true
+
+[[files]]
 file = "mods/litematica.pw.toml"
 hash = "52ef59f7ed9342246949143d2f5d5a64ca3344bb1d3247c32e11387f6c950dc0"
 metafile = true
