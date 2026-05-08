@@ -372,3 +372,8 @@ metafile = true
 file = "shaderpacks/photon-shader.pw.toml"
 hash = "fddf28902127ae2fe53807de3191349438190e5de2d3fdeb90725a98cbee7608"
 metafile = true
+
+[[files]]
+file = "shaderpacks/solas-shader.pw.toml"
+hash = "73d81104463ea5baeda1cadaa91a5aa10b8da92698ded502c244d809b31d0cb1"
+metafile = true
