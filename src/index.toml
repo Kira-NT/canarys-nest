@@ -138,6 +138,11 @@ hash = "ed1778f8d268b2502352a149239707c3993dc5d4f10006f671d51562558ec979"
 metafile = true
 
 [[files]]
+file = "mods/iris.pw.toml"
+hash = "bb5dd1317e7ec98f23044b6ff4e3d04033b7fd145a9a83adcc85006976e4bf30"
+metafile = true
+
+[[files]]
 file = "mods/krypton.pw.toml"
 hash = "8b27aafb75d29b7601cf79a4cc26d69ac88248f7455293fbc061c0681899013e"
 metafile = true

@@ -1,0 +1,13 @@
+name = "Iris Shaders"
+filename = "iris-fabric-1.10.9+mc26.1.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/YL57xq9U/versions/MwcLS51S/iris-fabric-1.10.9%2Bmc26.1.1.jar"
+hash-format = "sha256"
+hash = "aea0eefb174d19ad97a812b6de2e304f0d3abc50357b316908cf1035f1514b07"
+
+[update]
+[update.modrinth]
+mod-id = "YL57xq9U"
+version = "MwcLS51S"
