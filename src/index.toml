@@ -152,6 +152,11 @@ hash = "2bf3ab38c28066ab88f0c17d1bd1ca570c01206f79df3ecbadffe6056c27f213"
 metafile = true
 
 [[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "40820be20766f838909b0b95d1d6f259b5fb98a02ed86f153a0570c86f5d123b"
+metafile = true
+
+[[files]]
 file = "mods/syncmatica.pw.toml"
 hash = "fc097907f960474e5465e55e471f37313e124d77eeaf3987b51fc053b7027076"
 metafile = true
@@ -159,6 +164,11 @@ metafile = true
 [[files]]
 file = "mods/tweakeroo.pw.toml"
 hash = "3209f18bb9b93664a67501a97f33b5cc51765d6e7cbc45ed56edbe41a524c0f2"
+metafile = true
+
+[[files]]
+file = "mods/voice-chat-interaction.pw.toml"
+hash = "36cb617e795823e69cd9de5a567a14c3005f94996c96d77297b337a1ad44d7c9"
 metafile = true
 
 [[files]]

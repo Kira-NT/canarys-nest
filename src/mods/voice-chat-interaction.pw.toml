@@ -1,0 +1,13 @@
+name = "Voice Chat Interaction"
+filename = "vcinteraction-fabric-1.0.8+26.1.2.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/qsSP2ZZ0/versions/iOesV3fA/vcinteraction-fabric-1.0.8%2B26.1.2.jar"
+hash-format = "sha256"
+hash = "d98064b08fcaee6fd02d3e9dee671342fc96c624d1323211d9f696cfa20df76b"
+
+[update]
+[update.modrinth]
+mod-id = "qsSP2ZZ0"
+version = "iOesV3fA"
