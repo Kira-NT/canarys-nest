@@ -413,6 +413,10 @@ file = "resourcepacks/unique_axolotl_buckets.zip"
 hash = "f5af70ce7c359e143970d8066af250f86a1d6608b1dd602144388f41d05efce9"
 
 [[files]]
+file = "resourcepacks/unique_painting_items.zip"
+hash = "ac36b32687f4dd71f6dfd8556767cac11a8205293f99364b7828832c840cfc40"
+
+[[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
 hash = "170b76f9ecf78e45a6548a16378dc03b0cbf0c3f4029abfa60be8364d23c7703"
 metafile = true
