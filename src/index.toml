@@ -133,6 +133,11 @@ hash = "2865170191d28b42742791d958ede14ee88c35c54c3a07291f0698d9bd5a2586"
 metafile = true
 
 [[files]]
+file = "mods/clickthrough+.pw.toml"
+hash = "0b3f43f214eb4e4d81c864e682bff0e7394629e167bcc696538c52d758183bb3"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "26fb1635fda77cd3f3f8eb43a26ce0a943882f66e4a34ab7554bd533d929e229"
 metafile = true
