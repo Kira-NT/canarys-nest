@@ -31,6 +31,11 @@ hash = "7bfab94d2725a89e461667ff895fd93490e4b3013816c9973cef346dac99d3f0"
 metafile = true
 
 [[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "26fb1635fda77cd3f3f8eb43a26ce0a943882f66e4a34ab7554bd533d929e229"
+metafile = true
+
+[[files]]
 file = "mods/datapack-injector.pw.toml"
 hash = "b7cc77d681002fb0630dbf303fd7dd6760b471f05127a820ac05ac9a10ed3a3c"
 metafile = true
