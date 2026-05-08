@@ -1,0 +1,35 @@
+name: release
+
+on:
+  release:
+    types:
+      - published
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-go@v6
+        with:
+          go-version: stable
+
+      - name: Build
+        run: |
+          ./packwiz modrinth export
+          mv *.mrpack "$(echo *.mrpack | sed 's/[^-]*/canarys-nest/')"
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v7
+        with:
+          name: build
+          if-no-files-found: error
+          path: "*.mrpack"
+
+      - name: Publish build artifacts
+        uses: Kira-NT/mc-publish@v3.3
+        with:
+          files: "*.mrpack"
+          github-token: ${{ secrets.GITHUB_TOKEN }}
