@@ -369,6 +369,11 @@ hash = "9e00f369582547e60a6a81030c6694dcd9199ad1735d6028f8cc92f616566385"
 metafile = true
 
 [[files]]
+file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
+hash = "81d55f15bad46c9f2e75f14cb85dc1cd68336ed066dc955864b9a9170416535d"
+metafile = true
+
+[[files]]
 file = "shaderpacks/photon-shader.pw.toml"
 hash = "fddf28902127ae2fe53807de3191349438190e5de2d3fdeb90725a98cbee7608"
 metafile = true
