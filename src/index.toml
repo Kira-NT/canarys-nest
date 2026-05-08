@@ -21,6 +21,10 @@ file = "config/cwb.json"
 hash = "1c8776846c8956a6081f16699a0a3cbe1678f4ed692ecbe35fe884bbf95cbaaf"
 
 [[files]]
+file = "config/entityculling.json"
+hash = "fbf19a5e09546c4aeddd5c667580adc2f23b106ac4dede1aede9ebbf921679d8"
+
+[[files]]
 file = "config/forgeconfigapiport.toml"
 hash = "f9d5c339e4866515f0cde6df7fccbc9b2a9e447eb56f455ea162458a0d0b45b4"
 
@@ -43,6 +47,10 @@ hash = "3668ffe56c496c45369d05a5a31c08f2b7455f0d5878c603a69233a159e4e15a"
 [[files]]
 file = "config/modmenu.json"
 hash = "c03a49d77123f6ab155d9da6d9ef9297642de57c5812b748273f801e36582381"
+
+[[files]]
+file = "config/moreculling.toml"
+hash = "64b7c13d3f0bd579685fe32dba527a4193b64d9a8be2867e70d56fabdaf7b142"
 
 [[files]]
 file = "config/skinlayers.json"
@@ -96,6 +104,11 @@ hash = "b7cc77d681002fb0630dbf303fd7dd6760b471f05127a820ac05ac9a10ed3a3c"
 metafile = true
 
 [[files]]
+file = "mods/entityculling.pw.toml"
+hash = "bb7c51ec488cef7b1a5409743c6347a3bc85f4beb77dedfd1c47e07d0256345f"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "93c099efb53e15580f956026a28ba432f0d8a23146fc743632cf088f515395ff"
 metafile = true
@@ -143,6 +156,11 @@ metafile = true
 [[files]]
 file = "mods/modmenu.pw.toml"
 hash = "ae579b4190e270024817fc58361c22e16e16f1bed67e7ef8e58ec50378c0873e"
+metafile = true
+
+[[files]]
+file = "mods/moreculling.pw.toml"
+hash = "74819cfc22adcb2f6c76483d0598a4670ea03209630e9571f3e8b05d5d1a9a42"
 metafile = true
 
 [[files]]
