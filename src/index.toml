@@ -377,6 +377,10 @@ hash = "2fedac391c9ea08e5af55c3a58c10ee9e6b79fde9094e85a104e334a8c0913ea"
 metafile = true
 
 [[files]]
+file = "resourcepacks/numbered_hotbar.zip"
+hash = "3c472c720214bca41cdafd26a0a660bf3454d898489f4dfed975f7d19b8bdb46"
+
+[[files]]
 file = "resourcepacks/quieter_dispensers_and_droppers.zip"
 hash = "3de9a54052475cf5a1eff3533ec60fac6564d428d0b616f8728b8e54ac94c523"
 
