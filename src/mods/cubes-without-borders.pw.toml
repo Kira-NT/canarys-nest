@@ -1,0 +1,13 @@
+name = "Cubes Without Borders"
+filename = "cwb-4.0.2+26.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ETlrkaYF/versions/j51j0ihr/cwb-4.0.2%2B26.1.jar"
+hash-format = "sha256"
+hash = "4edf94e56afd860a0e2e4cd17aa4948dca3d3152152a4fcd6a663537046e640c"
+
+[update]
+[update.modrinth]
+mod-id = "ETlrkaYF"
+version = "j51j0ihr"

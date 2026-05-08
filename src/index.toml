@@ -9,6 +9,10 @@ file = "config/armorposer-common.toml"
 hash = "42e8cebb677213da0b6cc75839d0a1066771eeff8e93eb46bd99bb039e445a59"
 
 [[files]]
+file = "config/cwb.json"
+hash = "1c8776846c8956a6081f16699a0a3cbe1678f4ed692ecbe35fe884bbf95cbaaf"
+
+[[files]]
 file = "config/forgeconfigapiport.toml"
 hash = "f9d5c339e4866515f0cde6df7fccbc9b2a9e447eb56f455ea162458a0d0b45b4"
 
@@ -57,6 +61,11 @@ metafile = true
 [[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "26fb1635fda77cd3f3f8eb43a26ce0a943882f66e4a34ab7554bd533d929e229"
+metafile = true
+
+[[files]]
+file = "mods/cubes-without-borders.pw.toml"
+hash = "f587ddf853314aa0d8f64de0c0adc8ad60dac2e17931a4a31808c29a4d47b748"
 metafile = true
 
 [[files]]

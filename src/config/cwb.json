@@ -1,0 +1,17 @@
+{
+  "fullscreenMode": "OFF",
+  "preferredFullscreenMode": "BORDERLESS",
+  "useScaledFramebuffer": true,
+  "pauseOnLostFocusDuringMultiplayer": false,
+  "fullscreenType": "minecraft:default",
+  "borderlessFullscreenType": "minecraft:hybrid",
+  "linux": {
+    "borderlessFullscreenType": "linux:borderless"
+  },
+  "macos": {
+    "borderlessFullscreenType": "macos:borderless"
+  },
+  "windows": {
+    "borderlessFullscreenType": "minecraft:windowed"
+  }
+}
