@@ -83,6 +83,11 @@ hash = "03ecfd492cdb19fb6c37dd02ffb0458b6dad1efe2907333e893190594e83e3c2"
 metafile = true
 
 [[files]]
+file = "mods/servux.pw.toml"
+hash = "2bf3ab38c28066ab88f0c17d1bd1ca570c01206f79df3ecbadffe6056c27f213"
+metafile = true
+
+[[files]]
 file = "mods/yacl.pw.toml"
 hash = "72bdf0c8cd10786b32b7bc8bf0e2c5dbbf9b3ee88e197bf55629612b2dacaf1c"
 metafile = true
