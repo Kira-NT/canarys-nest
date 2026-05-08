@@ -149,6 +149,10 @@ file = "datapacks/unlock_all_recipes.zip"
 hash = "04fcc74aaaa69a0e1fcc48fa9edfb0a20c2b3b51ce7da0b0aa06345eae8f6cf8"
 
 [[files]]
+file = "datapacks/wandering_trades.zip"
+hash = "ba637db191a7b228dea3c0062358a8c5f3279926e4662f3f3af70b019ccfa8a8"
+
+[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "ed8c695264994447d5ef5d0c9032f9e427c2972a628cc90d5c504c1f61f4f0a0"
 metafile = true
