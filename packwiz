@@ -1,0 +1,33 @@
+#!/bin/sh
+
+readprop() {
+  sed -n '/^\s*'"${2}"'=/{s/[^=]*=//;p;q0};$q1' "${1}" 2> /dev/null || echo "${3}"
+}
+
+PACKWIZ_PROPERTIES=${PACKWIZ_PROPERTIES:-"$(realpath -m "$(dirname "${0}")")/.packwiz/packwiz.properties"}
+PACKWIZ_HOME=${PACKWIZ_HOME:-"$(realpath -m "$(dirname "${PACKWIZ_PROPERTIES}")")"}
+PACKWIZ_BIN=${PACKWIZ_BIN:-"${PACKWIZ_HOME}/bin"}
+PACKWIZ_CACHE=${PACKWIZ_CACHE:-"${PACKWIZ_HOME}/cache"}
+PACKWIZ_CONFIG=${PACKWIZ_CONFIG:-"${PACKWIZ_HOME}/packwiz.toml"}
+PACKWIZ_ROOT=${PACKWIZ_ROOT:-"$(readprop "${PACKWIZ_PROPERTIES}" root src)"}
+
+PACKWIZ_PACKAGE=${PACKWIZ_PACKAGE:-"$(readprop "${PACKWIZ_PROPERTIES}" package github.com/packwiz/packwiz)"}
+PACKWIZ_PACKAGE_NAME=${PACKWIZ_PACKAGE%%@*}
+PACKWIZ_PACKAGE_VERSION=${PACKWIZ_PACKAGE##"${PACKWIZ_PACKAGE_NAME}"}
+PACKWIZ_PACKAGE_VERSION=${PACKWIZ_PACKAGE_VERSION##@}
+PACKWIZ_PACKAGE_VERSION=${PACKWIZ_PACKAGE_VERSION:-"${PACKWIZ_VERSION:-"$(readprop "${PACKWIZ_PROPERTIES}" version latest)"}"}
+
+PACKWIZ_FILENAME=${PACKWIZ_BIN}/${PACKWIZ_PACKAGE_VERSION}/${PACKWIZ_PACKAGE_NAME##*/}
+if [ ! -x "${PACKWIZ_FILENAME}" ]; then
+  PACKWIZ_PACKAGE_VERSION=$(go list -f "{{.Version}}" -m "${PACKWIZ_PACKAGE_NAME}@${PACKWIZ_PACKAGE_VERSION}") || exit
+  PACKWIZ_DIRNAME=${PACKWIZ_BIN}/${PACKWIZ_PACKAGE_VERSION}
+  PACKWIZ_FILENAME=${PACKWIZ_DIRNAME}/${PACKWIZ_PACKAGE_NAME##*/}
+
+  if [ ! -x "${PACKWIZ_FILENAME}" ]; then
+    GOBIN="$(realpath -m "${PACKWIZ_DIRNAME}")" go install "${PACKWIZ_PACKAGE_NAME}@${PACKWIZ_PACKAGE_VERSION}" &&
+    chmod a+x "${PACKWIZ_FILENAME}" ||
+    exit
+  fi
+fi
+
+"${PACKWIZ_FILENAME}" --cache "${PACKWIZ_CACHE}" --config "${PACKWIZ_CONFIG}" --meta-folder-base "${PACKWIZ_ROOT}" --pack-file "${PACKWIZ_ROOT}/pack.toml" "$@"
