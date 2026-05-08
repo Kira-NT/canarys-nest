@@ -1,0 +1,13 @@
+name = "LambDynamicLights - Dynamic Lights"
+filename = "lambdynamiclights-4.10.1+26.1.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/yBW8D80W/versions/XrvvtEB5/lambdynamiclights-4.10.1%2B26.1.1.jar"
+hash-format = "sha256"
+hash = "0864422a6c1717123670969e1719f0cf665d422a6799dad533eba8f63f083b7d"
+
+[update]
+[update.modrinth]
+mod-id = "yBW8D80W"
+version = "XrvvtEB5"

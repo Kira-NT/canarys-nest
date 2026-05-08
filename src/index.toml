@@ -25,6 +25,10 @@ file = "config/forgeconfigapiport.toml"
 hash = "f9d5c339e4866515f0cde6df7fccbc9b2a9e447eb56f455ea162458a0d0b45b4"
 
 [[files]]
+file = "config/lambdynlights.toml"
+hash = "774204f5b4d50547d5a99d5ca35c7f20333e1483506180d94446a50169407d1c"
+
+[[files]]
 file = "config/litematica.json"
 hash = "1d24964224c51743438a85e05b6fe9066813cca23b92e6ba89941c4f867834a5"
 
@@ -114,6 +118,11 @@ metafile = true
 [[files]]
 file = "mods/krypton.pw.toml"
 hash = "8b27aafb75d29b7601cf79a4cc26d69ac88248f7455293fbc061c0681899013e"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "8275eab487f7dc24a737d227330d7c329b693555bc20373c2f6b7799bb0a6d49"
 metafile = true
 
 [[files]]
