@@ -105,6 +105,10 @@ file = "config/zoomify.json"
 hash = "536b47361a7630806b205cf28e0370abc9707b6d1a3e14444d9326135ed759e0"
 
 [[files]]
+file = "datapacks/anti_enderman_grief.zip"
+hash = "d3db7fb9ef76d2fe782850c61c9878a2ccc9fc8a986eccc25a9f58da33c2366b"
+
+[[files]]
 file = "datapacks/armor_statues.zip"
 hash = "7a080b2f89454ba12c210db2ebfb2700429b426b27c88a4af84a992b10b3ca42"
 
