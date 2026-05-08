@@ -1,10 +1,12 @@
 name = "Canary's Nest"
 author = "Kira-NT"
-version = "2.0.0-alpha.1+26.1.2"
+version = "2.0.0+26.1.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
+hash-format = "sha256"
+hash = "3700623541b6f995f0398919f24910dda0edd5063243fbe601e35ed27981151e"
 
 [versions]
 fabric = "0.19.2"
