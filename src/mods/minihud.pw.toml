@@ -1,0 +1,13 @@
+name = "MiniHUD"
+filename = "minihud-fabric-26.1.1-0.39.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/UMxybHE8/versions/pgXtQT2C/minihud-fabric-26.1.1-0.39.1.jar"
+hash-format = "sha256"
+hash = "bd6764e582abb2e056e23cf44463d8ee04bad0036855e15c6f9cbecf081e0376"
+
+[update]
+[update.modrinth]
+mod-id = "UMxybHE8"
+version = "pgXtQT2C"

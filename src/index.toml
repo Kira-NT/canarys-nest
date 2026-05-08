@@ -17,6 +17,10 @@ file = "config/malilib.json"
 hash = "d279b7cc6054b084db9f92bb6cea7fd8c93082ed405300d5922a96e8d8a21b57"
 
 [[files]]
+file = "config/minihud.json"
+hash = "3668ffe56c496c45369d05a5a31c08f2b7455f0d5878c603a69233a159e4e15a"
+
+[[files]]
 file = "config/modmenu.json"
 hash = "c03a49d77123f6ab155d9da6d9ef9297642de57c5812b748273f801e36582381"
 
@@ -70,6 +74,11 @@ metafile = true
 [[files]]
 file = "mods/malilib.pw.toml"
 hash = "623958de26cdcf44f2488b62b025974461e421edf99481391741c20fd2f109dd"
+metafile = true
+
+[[files]]
+file = "mods/minihud.pw.toml"
+hash = "c8baf55151cd878a77438e2d0f0553ccc83a06ec56aa733089d2acda093b8adb"
 metafile = true
 
 [[files]]
