@@ -157,6 +157,10 @@ file = "datapacks/wood_stripper.zip"
 hash = "2c2a4a760b6b3a2931e2109fe6b2347a50371d0705b45c54e779b9c857942abb"
 
 [[files]]
+file = "debug-profile.json"
+hash = "8ec0f4c4bd1cdc2653d905dcd971eabe9466fab99459e1dfc306e19b934a7762"
+
+[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "ed8c695264994447d5ef5d0c9032f9e427c2972a628cc90d5c504c1f61f4f0a0"
 metafile = true
@@ -405,6 +409,10 @@ metafile = true
 file = "mods/zoomify.pw.toml"
 hash = "e6f6007dd38ed13a012153ae2e707f67f715e5555f4232880959eba733fda333"
 metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "155eb8741c1b0e3571094045a5bc8226f30163662d157ae5727279ddd9bb6e84"
 
 [[files]]
 file = "resourcepacks/age_25_kelp.zip"
