@@ -13,6 +13,10 @@ file = "config/skinlayers.json"
 hash = "45162f45aa2db525a0edc483959f35b6d958ba2e54066a4f87e7f3c3f0f99166"
 
 [[files]]
+file = "config/yacl.json5"
+hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
+
+[[files]]
 file = "datapacks/armor_statues.zip"
 hash = "7a080b2f89454ba12c210db2ebfb2700429b426b27c88a4af84a992b10b3ca42"
 
@@ -29,4 +33,9 @@ metafile = true
 [[files]]
 file = "mods/datapack-injector.pw.toml"
 hash = "b7cc77d681002fb0630dbf303fd7dd6760b471f05127a820ac05ac9a10ed3a3c"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "72bdf0c8cd10786b32b7bc8bf0e2c5dbbf9b3ee88e197bf55629612b2dacaf1c"
 metafile = true
