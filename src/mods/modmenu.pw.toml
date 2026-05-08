@@ -1,0 +1,13 @@
+name = "Mod Menu"
+filename = "modmenu-18.0.0-alpha.8.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/mOgUt4GM/versions/jvjwXH6l/modmenu-18.0.0-alpha.8.jar"
+hash-format = "sha256"
+hash = "bb482d08e5409cdc721dcb25a3ecbd97f8c21ac15bf94fd8f2ca225229616430"
+
+[update]
+[update.modrinth]
+mod-id = "mOgUt4GM"
+version = "jvjwXH6l"

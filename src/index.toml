@@ -9,6 +9,10 @@ file = "config/armorposer-common.toml"
 hash = "42e8cebb677213da0b6cc75839d0a1066771eeff8e93eb46bd99bb039e445a59"
 
 [[files]]
+file = "config/modmenu.json"
+hash = "c03a49d77123f6ab155d9da6d9ef9297642de57c5812b748273f801e36582381"
+
+[[files]]
 file = "config/skinlayers.json"
 hash = "45162f45aa2db525a0edc483959f35b6d958ba2e54066a4f87e7f3c3f0f99166"
 
@@ -48,6 +52,16 @@ metafile = true
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
 hash = "413454e7b346a95a1367004d3e86da72df420be502f5c83b895edad6ae6996f3"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "ae579b4190e270024817fc58361c22e16e16f1bed67e7ef8e58ec50378c0873e"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "03ecfd492cdb19fb6c37dd02ffb0458b6dad1efe2907333e893190594e83e3c2"
 metafile = true
 
 [[files]]
