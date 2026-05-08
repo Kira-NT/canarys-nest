@@ -357,3 +357,13 @@ metafile = true
 file = "mods/zoomify.pw.toml"
 hash = "e6f6007dd38ed13a012153ae2e707f67f715e5555f4232880959eba733fda333"
 metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "170b76f9ecf78e45a6548a16378dc03b0cbf0c3f4029abfa60be8364d23c7703"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "9e00f369582547e60a6a81030c6694dcd9199ad1735d6028f8cc92f616566385"
+metafile = true
