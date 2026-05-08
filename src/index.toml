@@ -417,6 +417,10 @@ file = "resourcepacks/unique_painting_items.zip"
 hash = "ac36b32687f4dd71f6dfd8556767cac11a8205293f99364b7828832c840cfc40"
 
 [[files]]
+file = "resourcepacks/variated_villagers.zip"
+hash = "8895ebc8a2f2a15c68198d7f92989fe64b8a262978a8cdbbd2fbeff760e6b25f"
+
+[[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
 hash = "170b76f9ecf78e45a6548a16378dc03b0cbf0c3f4029abfa60be8364d23c7703"
 metafile = true
