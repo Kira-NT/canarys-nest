@@ -376,6 +376,10 @@ file = "resourcepacks/different_stems.zip"
 hash = "ad7eb9d1bf851f7bee473e28acaf9e49772eaf87e425d054404ef0c3f87eaa5d"
 
 [[files]]
+file = "resourcepacks/hd_shield_banner_patterns.zip"
+hash = "2e3950c013c61bc058ee48bc6d38278cbb19b131ff1462f44b61f0ea8ac547cf"
+
+[[files]]
 file = "resourcepacks/hoffens-minimal-armor.pw.toml"
 hash = "2fedac391c9ea08e5af55c3a58c10ee9e6b79fde9094e85a104e334a8c0913ea"
 metafile = true
