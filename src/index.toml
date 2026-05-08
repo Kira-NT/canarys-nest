@@ -95,6 +95,11 @@ hash = "7bfab94d2725a89e461667ff895fd93490e4b3013816c9973cef346dac99d3f0"
 metafile = true
 
 [[files]]
+file = "mods/better-block-entities.pw.toml"
+hash = "f12d88ac39788dee4437943a458626f9b63b7acf4f2f402a977b24d29b4457eb"
+metafile = true
+
+[[files]]
 file = "mods/chat-signing-hider.pw.toml"
 hash = "99ce2d92442e80dae61d70c14490770c813b37da9ee4368ac138659d9c82f2ae"
 metafile = true
