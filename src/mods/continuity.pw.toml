@@ -1,0 +1,13 @@
+name = "Continuity"
+filename = "continuity-3.0.1-beta.2+26.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/1IjD5062/versions/l1mM6Ov7/continuity-3.0.1-beta.2%2B26.1.jar"
+hash-format = "sha256"
+hash = "33e8acb7f264f691f2e6cf7c0d7b9152b54cf0353f37fc8a00d7312f26b36e3e"
+
+[update]
+[update.modrinth]
+mod-id = "1IjD5062"
+version = "l1mM6Ov7"
