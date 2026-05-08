@@ -100,8 +100,18 @@ hash = "f12d88ac39788dee4437943a458626f9b63b7acf4f2f402a977b24d29b4457eb"
 metafile = true
 
 [[files]]
+file = "mods/c2me-fabric.pw.toml"
+hash = "b9333d2cf8fd69760cb4263467fcb7ca60b8d7af2882573655b221b7383419ba"
+metafile = true
+
+[[files]]
 file = "mods/chat-signing-hider.pw.toml"
 hash = "99ce2d92442e80dae61d70c14490770c813b37da9ee4368ac138659d9c82f2ae"
+metafile = true
+
+[[files]]
+file = "mods/chunky.pw.toml"
+hash = "2865170191d28b42742791d958ede14ee88c35c54c3a07291f0698d9bd5a2586"
 metafile = true
 
 [[files]]
