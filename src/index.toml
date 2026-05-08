@@ -137,6 +137,10 @@ file = "datapacks/player_head_drops.zip"
 hash = "4caf74b5402bdd78018ccd93a3578790c5151380eed57803f149732798a0165b"
 
 [[files]]
+file = "datapacks/silence_mobs.zip"
+hash = "29e9d9041e7070a1bcfd6722ba0ffd4750f7c80873f382cf13b0408bef6aef34"
+
+[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "ed8c695264994447d5ef5d0c9032f9e427c2972a628cc90d5c504c1f61f4f0a0"
 metafile = true
