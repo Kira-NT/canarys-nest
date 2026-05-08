@@ -153,6 +153,10 @@ file = "datapacks/wandering_trades.zip"
 hash = "ba637db191a7b228dea3c0062358a8c5f3279926e4662f3f3af70b019ccfa8a8"
 
 [[files]]
+file = "datapacks/wood_stripper.zip"
+hash = "2c2a4a760b6b3a2931e2109fe6b2347a50371d0705b45c54e779b9c857942abb"
+
+[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "ed8c695264994447d5ef5d0c9032f9e427c2972a628cc90d5c504c1f61f4f0a0"
 metafile = true
