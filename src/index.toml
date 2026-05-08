@@ -29,6 +29,10 @@ file = "config/skinlayers.json"
 hash = "45162f45aa2db525a0edc483959f35b6d958ba2e54066a4f87e7f3c3f0f99166"
 
 [[files]]
+file = "config/tweakeroo.json"
+hash = "86108c8136376eba00116e56294d8b2006e7c87d3a8087b7525e5167be3110e9"
+
+[[files]]
 file = "config/yacl.json5"
 hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
@@ -94,6 +98,11 @@ metafile = true
 [[files]]
 file = "mods/servux.pw.toml"
 hash = "2bf3ab38c28066ab88f0c17d1bd1ca570c01206f79df3ecbadffe6056c27f213"
+metafile = true
+
+[[files]]
+file = "mods/tweakeroo.pw.toml"
+hash = "3209f18bb9b93664a67501a97f33b5cc51765d6e7cbc45ed56edbe41a524c0f2"
 metafile = true
 
 [[files]]

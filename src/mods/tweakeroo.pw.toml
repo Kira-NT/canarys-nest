@@ -1,0 +1,13 @@
+name = "Tweakeroo"
+filename = "tweakeroo-fabric-26.1.1-0.28.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/t5wuYk45/versions/PmXBeL15/tweakeroo-fabric-26.1.1-0.28.1.jar"
+hash-format = "sha256"
+hash = "d73e040ce2bc30168f32420995abff22344b6768a41ef933dbfa9299570ab839"
+
+[update]
+[update.modrinth]
+mod-id = "t5wuYk45"
+version = "PmXBeL15"
