@@ -153,6 +153,11 @@ hash = "52ef59f7ed9342246949143d2f5d5a64ca3344bb1d3247c32e11387f6c950dc0"
 metafile = true
 
 [[files]]
+file = "mods/lithium.pw.toml"
+hash = "629724b26c01c66d2c792ab5c2be397d1f0bed816dbd361023ae0562e3f81e39"
+metafile = true
+
+[[files]]
 file = "mods/malilib.pw.toml"
 hash = "623958de26cdcf44f2488b62b025974461e421edf99481391741c20fd2f109dd"
 metafile = true
