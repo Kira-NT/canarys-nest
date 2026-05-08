@@ -33,6 +33,10 @@ file = "config/forgeconfigapiport.toml"
 hash = "f9d5c339e4866515f0cde6df7fccbc9b2a9e447eb56f455ea162458a0d0b45b4"
 
 [[files]]
+file = "config/immediatelyfast.json"
+hash = "d16232b7570268b51768ef5410f605117a0be072bf621cccde34d5a5098be566"
+
+[[files]]
 file = "config/lambdynlights.toml"
 hash = "774204f5b4d50547d5a99d5ca35c7f20333e1483506180d94446a50169407d1c"
 
@@ -135,6 +139,11 @@ metafile = true
 [[files]]
 file = "mods/forge-config-api-port.pw.toml"
 hash = "ed1778f8d268b2502352a149239707c3993dc5d4f10006f671d51562558ec979"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "dc16f0f7e19a3229f27e847064a8bff9b911c7a4f3c141920a81219265bb7630"
 metafile = true
 
 [[files]]
