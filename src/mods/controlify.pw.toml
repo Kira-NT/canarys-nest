@@ -1,0 +1,13 @@
+name = "Controlify (Controller support)"
+filename = "controlify-3.0.0+26.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DOUdJVEm/versions/J2qX8478/controlify-3.0.0%2B26.1-fabric.jar"
+hash-format = "sha256"
+hash = "cbc1361c3424067a023566cd3239d3b63ebdb8ef324642cd295402a03b51366b"
+
+[update]
+[update.modrinth]
+mod-id = "DOUdJVEm"
+version = "J2qX8478"

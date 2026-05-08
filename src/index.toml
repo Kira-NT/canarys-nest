@@ -77,6 +77,11 @@ hash = "26fb1635fda77cd3f3f8eb43a26ce0a943882f66e4a34ab7554bd533d929e229"
 metafile = true
 
 [[files]]
+file = "mods/controlify.pw.toml"
+hash = "8c5783b51404b0960c8cefc118c9feb0e3f28da8bd85d62420ccaf6d3a453226"
+metafile = true
+
+[[files]]
 file = "mods/cubes-without-borders.pw.toml"
 hash = "f587ddf853314aa0d8f64de0c0adc8ad60dac2e17931a4a31808c29a4d47b748"
 metafile = true
