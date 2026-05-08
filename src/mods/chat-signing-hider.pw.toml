@@ -1,0 +1,13 @@
+name = "Chat Signing Hider"
+filename = "chatsigninghider-fabric-1.0.5+26.1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/6KrNtW32/versions/LABg7LQt/chatsigninghider-fabric-1.0.5%2B26.1.2.jar"
+hash-format = "sha256"
+hash = "3efe6c2c7124bae65b271c2f193971bd3e1f4f8f7c5e566d55735678b2df8935"
+
+[update]
+[update.modrinth]
+mod-id = "6KrNtW32"
+version = "LABg7LQt"

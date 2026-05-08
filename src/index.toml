@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/NoChatReports/NCR-Client.json"
+hash = "d5576882c0c9858729c057ee7845b81729dfad302d729c05207108a068696701"
+
+[[files]]
+file = "config/NoChatReports/NCR-Common.json"
+hash = "0eaad2630bd70ade719f7810e805810ada25379269ea194e43d3eea30c51dec0"
+
+[[files]]
 file = "config/armorposer-client.toml"
 hash = "4cded1d853be8ac0dd8857e037620f3f22c4c2d979d45556a4fca6b75c5be492"
 
@@ -59,6 +67,11 @@ hash = "7bfab94d2725a89e461667ff895fd93490e4b3013816c9973cef346dac99d3f0"
 metafile = true
 
 [[files]]
+file = "mods/chat-signing-hider.pw.toml"
+hash = "99ce2d92442e80dae61d70c14490770c813b37da9ee4368ac138659d9c82f2ae"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "26fb1635fda77cd3f3f8eb43a26ce0a943882f66e4a34ab7554bd533d929e229"
 metafile = true
@@ -106,6 +119,21 @@ metafile = true
 [[files]]
 file = "mods/modmenu.pw.toml"
 hash = "ae579b4190e270024817fc58361c22e16e16f1bed67e7ef8e58ec50378c0873e"
+metafile = true
+
+[[files]]
+file = "mods/no-chat-reports.pw.toml"
+hash = "fe6bfcfac6cbb082e044b1c908fafd2e066ec60ed83f3cb60b76d861e49ed395"
+metafile = true
+
+[[files]]
+file = "mods/no-chat-restrictions.pw.toml"
+hash = "6a04c73b464ed46bd0a88a6a45eddb5a03a015bd9a751055605d6dbd466a97d9"
+metafile = true
+
+[[files]]
+file = "mods/no-telemetry.pw.toml"
+hash = "d6dbf42e1cf8361240ddd15dbf8c1a066401ad7a6de125568decb4f6d5edbfc8"
 metafile = true
 
 [[files]]
