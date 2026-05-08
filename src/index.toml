@@ -359,6 +359,11 @@ hash = "e6f6007dd38ed13a012153ae2e707f67f715e5555f4232880959eba733fda333"
 metafile = true
 
 [[files]]
+file = "resourcepacks/hoffens-minimal-armor.pw.toml"
+hash = "2fedac391c9ea08e5af55c3a58c10ee9e6b79fde9094e85a104e334a8c0913ea"
+metafile = true
+
+[[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
 hash = "170b76f9ecf78e45a6548a16378dc03b0cbf0c3f4029abfa60be8364d23c7703"
 metafile = true
