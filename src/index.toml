@@ -29,6 +29,10 @@ file = "config/cwb.json"
 hash = "1c8776846c8956a6081f16699a0a3cbe1678f4ed692ecbe35fe884bbf95cbaaf"
 
 [[files]]
+file = "config/do_a_barrel_roll-client.json"
+hash = "ee32faf303d3beaff76ee54091bc95788048046b6e948ea7795d1eb34f365607"
+
+[[files]]
 file = "config/entityculling.json"
 hash = "fbf19a5e09546c4aeddd5c667580adc2f23b106ac4dede1aede9ebbf921679d8"
 
@@ -75,6 +79,14 @@ hash = "45121987f8bbbb948bd5096ffb02b1361c762b3e34836b3f9097a9a4ef7222d4"
 [[files]]
 file = "config/skinlayers.json"
 hash = "45162f45aa2db525a0edc483959f35b6d958ba2e54066a4f87e7f3c3f0f99166"
+
+[[files]]
+file = "config/transition.json"
+hash = "6c0060c7301372bbc414f86a139b383e34fb620f0621badd71bb19efc3f26767"
+
+[[files]]
+file = "config/trender.json"
+hash = "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
 
 [[files]]
 file = "config/tweakeroo.json"
@@ -142,6 +154,11 @@ hash = "2865170191d28b42742791d958ede14ee88c35c54c3a07291f0698d9bd5a2586"
 metafile = true
 
 [[files]]
+file = "mods/cicada.pw.toml"
+hash = "b1008664ed11aef1dac30757a94d0eaf9e82504c5ee10769c771cb57710b1e0e"
+metafile = true
+
+[[files]]
 file = "mods/clickthrough+.pw.toml"
 hash = "0b3f43f214eb4e4d81c864e682bff0e7394629e167bcc696538c52d758183bb3"
 metafile = true
@@ -169,6 +186,11 @@ metafile = true
 [[files]]
 file = "mods/datapack-injector.pw.toml"
 hash = "b7cc77d681002fb0630dbf303fd7dd6760b471f05127a820ac05ac9a10ed3a3c"
+metafile = true
+
+[[files]]
+file = "mods/do-a-barrel-roll.pw.toml"
+hash = "7252b6c3a0617334c24525518a40245ad3887184c1d520b6adda93d7222f0674"
 metafile = true
 
 [[files]]
