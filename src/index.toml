@@ -65,6 +65,10 @@ file = "config/moreculling.toml"
 hash = "64b7c13d3f0bd579685fe32dba527a4193b64d9a8be2867e70d56fabdaf7b142"
 
 [[files]]
+file = "config/notenoughanimations.json"
+hash = "45121987f8bbbb948bd5096ffb02b1361c762b3e34836b3f9097a9a4ef7222d4"
+
+[[files]]
 file = "config/skinlayers.json"
 hash = "45162f45aa2db525a0edc483959f35b6d958ba2e54066a4f87e7f3c3f0f99166"
 
@@ -241,6 +245,11 @@ metafile = true
 [[files]]
 file = "mods/no-telemetry.pw.toml"
 hash = "d6dbf42e1cf8361240ddd15dbf8c1a066401ad7a6de125568decb4f6d5edbfc8"
+metafile = true
+
+[[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "0765f2dcb044897c4c4fc779dd3ecdf5217f11dc3bb8a991b4219493c0ccfc88"
 metafile = true
 
 [[files]]
