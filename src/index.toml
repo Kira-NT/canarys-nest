@@ -121,6 +121,10 @@ file = "datapacks/mini_blocks.zip"
 hash = "c6b5a538791f3af1c1f8a7626fc57f13b76db98f506f50b2373f8d4e8e10f026"
 
 [[files]]
+file = "datapacks/more_effective_tools.zip"
+hash = "cf84a939d342281df08a3985ab74103ee2003831127da962bd6bc5c29a6b4f9f"
+
+[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "ed8c695264994447d5ef5d0c9032f9e427c2972a628cc90d5c504c1f61f4f0a0"
 metafile = true
