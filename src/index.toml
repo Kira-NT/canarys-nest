@@ -145,6 +145,10 @@ file = "datapacks/universal_dyeing.zip"
 hash = "f42b890b44a73d5be014d7783ed8da68775ad7f29539ddef81ea1ab28481cc10"
 
 [[files]]
+file = "datapacks/unlock_all_recipes.zip"
+hash = "04fcc74aaaa69a0e1fcc48fa9edfb0a20c2b3b51ce7da0b0aa06345eae8f6cf8"
+
+[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "ed8c695264994447d5ef5d0c9032f9e427c2972a628cc90d5c504c1f61f4f0a0"
 metafile = true
