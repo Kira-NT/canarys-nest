@@ -1,0 +1,13 @@
+name = "Bobby"
+filename = "bobby-5.2.12+mc26.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/M08ruV16/versions/8gsFUovP/bobby-5.2.12%2Bmc26.1.jar"
+hash-format = "sha256"
+hash = "6731e647ab8d7cec1ba2bbf3e7598bb396208a3d12dbe19930e20b9916f4c713"
+
+[update]
+[update.modrinth]
+mod-id = "M08ruV16"
+version = "8gsFUovP"

@@ -100,6 +100,11 @@ hash = "f12d88ac39788dee4437943a458626f9b63b7acf4f2f402a977b24d29b4457eb"
 metafile = true
 
 [[files]]
+file = "mods/bobby.pw.toml"
+hash = "5aab6e08e359c8c5516f6f782544beeb07ce291b8311dca48e76c6ae6a544488"
+metafile = true
+
+[[files]]
 file = "mods/c2me-fabric.pw.toml"
 hash = "b9333d2cf8fd69760cb4263467fcb7ca60b8d7af2882573655b221b7383419ba"
 metafile = true
@@ -262,6 +267,11 @@ metafile = true
 [[files]]
 file = "mods/tweakeroo.pw.toml"
 hash = "3209f18bb9b93664a67501a97f33b5cc51765d6e7cbc45ed56edbe41a524c0f2"
+metafile = true
+
+[[files]]
+file = "mods/view-distance-fix.pw.toml"
+hash = "5471580d2ac5dbfe04f213b98db853b9ec02cd98b2178749f7efa2bd18672524"
 metafile = true
 
 [[files]]

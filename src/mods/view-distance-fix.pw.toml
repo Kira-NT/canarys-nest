@@ -1,0 +1,13 @@
+name = "View Distance Fix"
+filename = "viewdistancefix-fabric-1.0.2+26.1.2.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/nxrXbh5K/versions/vH4elviA/viewdistancefix-fabric-1.0.2%2B26.1.2.jar"
+hash-format = "sha256"
+hash = "5dd74cd86f6045231c1c1ee1f132acb79432a43148beac2ec303348e66664685"
+
+[update]
+[update.modrinth]
+mod-id = "nxrXbh5K"
+version = "vH4elviA"
