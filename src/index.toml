@@ -125,6 +125,10 @@ file = "datapacks/more_effective_tools.zip"
 hash = "cf84a939d342281df08a3985ab74103ee2003831127da962bd6bc5c29a6b4f9f"
 
 [[files]]
+file = "datapacks/more_mob_heads.zip"
+hash = "4c7154320ec9a0372c547ddd4a3946c0b9b1adfa8a4edd6b3fa841cbe6bd8955"
+
+[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "ed8c695264994447d5ef5d0c9032f9e427c2972a628cc90d5c504c1f61f4f0a0"
 metafile = true
