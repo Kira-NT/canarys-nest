@@ -13,6 +13,10 @@ file = "config/forgeconfigapiport.toml"
 hash = "f9d5c339e4866515f0cde6df7fccbc9b2a9e447eb56f455ea162458a0d0b45b4"
 
 [[files]]
+file = "config/malilib.json"
+hash = "d279b7cc6054b084db9f92bb6cea7fd8c93082ed405300d5922a96e8d8a21b57"
+
+[[files]]
 file = "config/modmenu.json"
 hash = "c03a49d77123f6ab155d9da6d9ef9297642de57c5812b748273f801e36582381"
 
@@ -61,6 +65,11 @@ metafile = true
 [[files]]
 file = "mods/forge-config-api-port.pw.toml"
 hash = "ed1778f8d268b2502352a149239707c3993dc5d4f10006f671d51562558ec979"
+metafile = true
+
+[[files]]
+file = "mods/malilib.pw.toml"
+hash = "623958de26cdcf44f2488b62b025974461e421edf99481391741c20fd2f109dd"
 metafile = true
 
 [[files]]
