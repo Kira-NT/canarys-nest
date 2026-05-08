@@ -1,0 +1,13 @@
+name = "Fast IP Ping"
+filename = "fast-ip-ping-v1.0.10-mc26.1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/9mtu0sUO/versions/5Sggn6uD/fast-ip-ping-v1.0.10-mc26.1.2.jar"
+hash-format = "sha256"
+hash = "bfe2ba920bf5430c12a48769e035a1579a75a0bac99797f38d7b2f52ce99e1c1"
+
+[update]
+[update.modrinth]
+mod-id = "9mtu0sUO"
+version = "5Sggn6uD"

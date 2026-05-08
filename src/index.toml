@@ -97,6 +97,11 @@ hash = "413454e7b346a95a1367004d3e86da72df420be502f5c83b895edad6ae6996f3"
 metafile = true
 
 [[files]]
+file = "mods/fast-ip-ping.pw.toml"
+hash = "efe365881e943d0fedcc0f57d590db239d947a7daf3a5c7659e740a928ac830b"
+metafile = true
+
+[[files]]
 file = "mods/forge-config-api-port.pw.toml"
 hash = "ed1778f8d268b2502352a149239707c3993dc5d4f10006f671d51562558ec979"
 metafile = true
