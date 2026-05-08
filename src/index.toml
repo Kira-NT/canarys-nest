@@ -69,6 +69,10 @@ file = "config/tweakeroo.json"
 hash = "86108c8136376eba00116e56294d8b2006e7c87d3a8087b7525e5167be3110e9"
 
 [[files]]
+file = "config/waveycapes.json"
+hash = "8ba8caf036bac59033157842f7812cf3eca3434a02d2e7e59648214fe42c48fc"
+
+[[files]]
 file = "config/yacl.json5"
 hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
@@ -248,6 +252,11 @@ metafile = true
 [[files]]
 file = "mods/voice-chat-interaction.pw.toml"
 hash = "36cb617e795823e69cd9de5a567a14c3005f94996c96d77297b337a1ad44d7c9"
+metafile = true
+
+[[files]]
+file = "mods/wavey-capes.pw.toml"
+hash = "275eb1d921c0b5162c61dfc11016dccbd9a1a2c0f73a030f17c3db7a2a831efc"
 metafile = true
 
 [[files]]
