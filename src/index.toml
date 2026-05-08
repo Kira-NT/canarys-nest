@@ -41,6 +41,11 @@ hash = "b7cc77d681002fb0630dbf303fd7dd6760b471f05127a820ac05ac9a10ed3a3c"
 metafile = true
 
 [[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "93c099efb53e15580f956026a28ba432f0d8a23146fc743632cf088f515395ff"
+metafile = true
+
+[[files]]
 file = "mods/yacl.pw.toml"
 hash = "72bdf0c8cd10786b32b7bc8bf0e2c5dbbf9b3ee88e197bf55629612b2dacaf1c"
 metafile = true
