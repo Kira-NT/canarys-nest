@@ -46,6 +46,11 @@ hash = "93c099efb53e15580f956026a28ba432f0d8a23146fc743632cf088f515395ff"
 metafile = true
 
 [[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "413454e7b346a95a1367004d3e86da72df420be502f5c83b895edad6ae6996f3"
+metafile = true
+
+[[files]]
 file = "mods/yacl.pw.toml"
 hash = "72bdf0c8cd10786b32b7bc8bf0e2c5dbbf9b3ee88e197bf55629612b2dacaf1c"
 metafile = true
