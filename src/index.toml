@@ -113,6 +113,10 @@ file = "datapacks/armor_statues.zip"
 hash = "7a080b2f89454ba12c210db2ebfb2700429b426b27c88a4af84a992b10b3ca42"
 
 [[files]]
+file = "datapacks/double_shulker_shells.zip"
+hash = "d3d7c2ac5786eb02d00496beb3cb3fcebc300de7b15f6319ec9d114ff5c76c2a"
+
+[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "ed8c695264994447d5ef5d0c9032f9e427c2972a628cc90d5c504c1f61f4f0a0"
 metafile = true
