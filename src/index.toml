@@ -17,6 +17,10 @@ file = "config/armorposer-common.toml"
 hash = "42e8cebb677213da0b6cc75839d0a1066771eeff8e93eb46bd99bb039e445a59"
 
 [[files]]
+file = "config/axiom/axiom.json"
+hash = "3e649fd339340f7b5129570ad7059c7a5656fb998b92b26811a97a07b3b3b8e4"
+
+[[files]]
 file = "config/carpet/default_carpet.conf"
 hash = "4226f6ad46addd3bbf463269b9ed7881d9a0de802db2dbe1f6256494077bc49e"
 
@@ -100,6 +104,11 @@ metafile = true
 [[files]]
 file = "mods/armor-poser.pw.toml"
 hash = "7bfab94d2725a89e461667ff895fd93490e4b3013816c9973cef346dac99d3f0"
+metafile = true
+
+[[files]]
+file = "mods/axiom.pw.toml"
+hash = "3d2d8b2fea222281deb4cce1368d5c8f958c4ebbb007501fd221fcefe5156917"
 metafile = true
 
 [[files]]
