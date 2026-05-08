@@ -1,0 +1,13 @@
+name = "3D Skin Layers"
+filename = "skinlayers3d-fabric-1.11.1-mc26.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/zV5r3pPn/versions/8kxiY3G1/skinlayers3d-fabric-1.11.1-mc26.1.jar"
+hash-format = "sha256"
+hash = "f5787a8207c9f1e1e6bad4f5a5d82d313eff68132babfd1621046d7da0492016"
+
+[update]
+[update.modrinth]
+mod-id = "zV5r3pPn"
+version = "8kxiY3G1"
