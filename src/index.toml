@@ -13,6 +13,10 @@ file = "config/forgeconfigapiport.toml"
 hash = "f9d5c339e4866515f0cde6df7fccbc9b2a9e447eb56f455ea162458a0d0b45b4"
 
 [[files]]
+file = "config/litematica.json"
+hash = "1d24964224c51743438a85e05b6fe9066813cca23b92e6ba89941c4f867834a5"
+
+[[files]]
 file = "config/malilib.json"
 hash = "d279b7cc6054b084db9f92bb6cea7fd8c93082ed405300d5922a96e8d8a21b57"
 
@@ -76,6 +80,11 @@ hash = "ed1778f8d268b2502352a149239707c3993dc5d4f10006f671d51562558ec979"
 metafile = true
 
 [[files]]
+file = "mods/litematica.pw.toml"
+hash = "52ef59f7ed9342246949143d2f5d5a64ca3344bb1d3247c32e11387f6c950dc0"
+metafile = true
+
+[[files]]
 file = "mods/malilib.pw.toml"
 hash = "623958de26cdcf44f2488b62b025974461e421edf99481391741c20fd2f109dd"
 metafile = true
@@ -98,6 +107,11 @@ metafile = true
 [[files]]
 file = "mods/servux.pw.toml"
 hash = "2bf3ab38c28066ab88f0c17d1bd1ca570c01206f79df3ecbadffe6056c27f213"
+metafile = true
+
+[[files]]
+file = "mods/syncmatica.pw.toml"
+hash = "fc097907f960474e5465e55e471f37313e124d77eeaf3987b51fc053b7027076"
 metafile = true
 
 [[files]]

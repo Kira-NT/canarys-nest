@@ -1,0 +1,13 @@
+name = "Litematica"
+filename = "litematica-fabric-26.1.1-0.27.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/bEpr0Arc/versions/bIi0RmrQ/litematica-fabric-26.1.1-0.27.1.jar"
+hash-format = "sha256"
+hash = "c2ee388be87176ff76bef45f2204701d93b829bb280e9204b61d9997dae85a66"
+
+[update]
+[update.modrinth]
+mod-id = "bEpr0Arc"
+version = "bIi0RmrQ"

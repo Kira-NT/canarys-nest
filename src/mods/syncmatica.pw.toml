@@ -1,0 +1,13 @@
+name = "Syncmatica"
+filename = "syncmatica-fabric-26.1.1-0.3.18.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bfneejKo/versions/hiDPXGGO/syncmatica-fabric-26.1.1-0.3.18.jar"
+hash-format = "sha256"
+hash = "9e43a5380f2f20f0a6b33fe587efcb67b603de9602d64b18d471c37122e67d82"
+
+[update]
+[update.modrinth]
+mod-id = "bfneejKo"
+version = "hiDPXGGO"
