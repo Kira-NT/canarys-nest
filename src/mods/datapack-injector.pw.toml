@@ -1,0 +1,13 @@
+name = "Datapack Injector"
+filename = "datapack-injector-fabric-1.0.0+26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9nFfpUyI/versions/cRufputz/datapack-injector-fabric-1.0.0%2B26.1.2.jar"
+hash-format = "sha256"
+hash = "8d6cb8e4584fb8bf4ddcce072d6c6f204b2360784304b2feb1146203fb2b6522"
+
+[update]
+[update.modrinth]
+mod-id = "9nFfpUyI"
+version = "cRufputz"
