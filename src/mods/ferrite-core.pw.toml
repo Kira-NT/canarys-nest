@@ -1,0 +1,13 @@
+name = "FerriteCore"
+filename = "ferritecore-9.0.0-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar"
+hash-format = "sha256"
+hash = "213966c72ed967acc7392beb28a866fba301ff56b9976c2e7801c2db7de6bf22"
+
+[update]
+[update.modrinth]
+mod-id = "uXXizFIs"
+version = "d5ddUdiB"

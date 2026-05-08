@@ -25,6 +25,10 @@ file = "config/entityculling.json"
 hash = "fbf19a5e09546c4aeddd5c667580adc2f23b106ac4dede1aede9ebbf921679d8"
 
 [[files]]
+file = "config/ferritecore.mixin.properties"
+hash = "fc4d7a195210fb6d32cdfc5a255b6d555ab0225da1a929b61d17dd6b5648c2ba"
+
+[[files]]
 file = "config/forgeconfigapiport.toml"
 hash = "f9d5c339e4866515f0cde6df7fccbc9b2a9e447eb56f455ea162458a0d0b45b4"
 
@@ -121,6 +125,11 @@ metafile = true
 [[files]]
 file = "mods/fast-ip-ping.pw.toml"
 hash = "efe365881e943d0fedcc0f57d590db239d947a7daf3a5c7659e740a928ac830b"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "7d190bf87f7130ef6f62815004fbc94542af07cb552473f0f21e125c4f4c50e7"
 metafile = true
 
 [[files]]
