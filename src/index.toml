@@ -208,6 +208,11 @@ hash = "40820be20766f838909b0b95d1d6f259b5fb98a02ed86f153a0570c86f5d123b"
 metafile = true
 
 [[files]]
+file = "mods/sodium.pw.toml"
+hash = "ac92b454453a72188cc2cf01fd96739febc68ae5b9d650f6e95b56f6802ba112"
+metafile = true
+
+[[files]]
 file = "mods/syncmatica.pw.toml"
 hash = "fc097907f960474e5465e55e471f37313e124d77eeaf3987b51fc053b7027076"
 metafile = true
