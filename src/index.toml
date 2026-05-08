@@ -129,6 +129,10 @@ file = "datapacks/more_mob_heads.zip"
 hash = "4c7154320ec9a0372c547ddd4a3946c0b9b1adfa8a4edd6b3fa841cbe6bd8955"
 
 [[files]]
+file = "datapacks/painting_picker.zip"
+hash = "ec372895a6b3ed116f4330e94df054dbea62d8c035310cbc44a2ec83bea7a827"
+
+[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "ed8c695264994447d5ef5d0c9032f9e427c2972a628cc90d5c504c1f61f4f0a0"
 metafile = true
